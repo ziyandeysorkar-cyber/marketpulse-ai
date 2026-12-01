@@ -1,3 +1,4 @@
+[![M8ven Score](https://m8ven.ai/badge/mcp/ziyandeysorkar-cyber-marketpulse-ai-cdd3wh)](https://m8ven.ai/mcp/ziyandeysorkar-cyber-marketpulse-ai-cdd3wh?s=readme)
 MARKETPULSE AI
 
 Your Autonomous Business Intelligence Partner
